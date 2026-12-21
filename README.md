@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=240&section=header&text=Akram%20Guroo&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%28Mobile%20%26%20Web%29&descAlignY=58&descSize=20" alt="Akram Guroo" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=200&section=header&text=Akram%20Guroo&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Akram Guroo" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=0A66C2&center=true&vCenter=true&width=760&lines=MERN+%7C+React+Native+%7C+Expo+%7C+Firebase;Building+OneBuddy+at+ANS+Oceanverse;Learning+System+Design+%26+Python;Led+a+3-person+team+to+ship+HirePath" alt="Typing animation" />
+  <b>Full-Stack Developer (Mobile & Web)</b><br/>
+  MERN · React Native · Expo · Firebase · Java Spring Boot<br/>
+  <i>Building OneBuddy at ANS Oceanverse</i>
 </p>
 
 <p align="center">
@@ -19,21 +21,23 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=💼%20Currently&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Currently" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=Currently&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Currently" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=2EA44F&center=true&vCenter=true&width=800&lines=🟢+ANS+Oceanverse+Technologies+Pvt+Ltd+·+OneBuddy+(Mobile);🟢+6+service+categories:+food,+grocery,+rides,+healthcare,+home+services,+delivery;🟢+Stack:+React+Native+·+Expo+Router+·+TypeScript+·+Firebase" alt="Currently typing" />
+  🟢 <b>ANS Oceanverse Technologies Private Limited</b> · OneBuddy (mobile)<br/>
+  Six service categories: food, grocery, rides, healthcare, home services, delivery<br/>
+  <code>React Native</code> · <code>Expo Router</code> · <code>TypeScript</code> · <code>Firebase</code>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=6B7280&center=true&vCenter=true&width=800&lines=Previously:+Saiteja+Infotech+Pvt+Ltd+·+rebuilt+company+website+(React/Vite+%2B+Spring+Boot)" alt="Previously" />
+  ⚪ <i>Previously:</i> Saiteja Infotech Private Limited · rebuilt company website (React/Vite + Spring Boot)
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=🚀%20Featured%20Projects&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Featured Projects" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=Featured%20Projects&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Featured Projects" />
 </p>
 
 <table>
@@ -107,7 +111,7 @@ Turns ingredients into recipes using Meta's Llama 3.3 via the Groq API.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=🛠️%20Tech%20Stack&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Tech Stack" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=Tech%20Stack&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Tech Stack" />
 </p>
 
 <p align="center">
@@ -115,27 +119,32 @@ Turns ingredients into recipes using Meta's Llama 3.3 via the Groq API.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=800&color=0A66C2&center=true&vCenter=true&width=800&lines=React+Native+·+Expo+·+Socket.io+·+Swagger+·+Thunder+Client+·+Cloudinary+·+Render" alt="More tools" />
+  <code>React Native</code> · <code>Expo</code> · <code>Socket.io</code> · <code>Swagger</code> · <code>Thunder Client</code> · <code>Cloudinary</code> · <code>Render</code>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=📚%20Learning%20Now&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Learning Now" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=Learning%20Now&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Learning Now" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=F59E0B&center=true&vCenter=true&width=800&lines=🔨+Mobile+app+architecture+(React+Native+·+Expo+·+TypeScript);🧠+System+design,+starting+with+high-level+planning;🧮+DSA+fundamentals+in+JavaScript+(planned+next);🐍+Python" alt="Learning now" />
+  🔨 Mobile app architecture (React Native · Expo · TypeScript)<br/>
+  🧠 System design, starting with high-level planning<br/>
+  🧮 DSA fundamentals in JavaScript <i>(planned next)</i><br/>
+  🐍 Python
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=🎓%20Education&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Education" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=Education&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Education" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=800&lines=🎓+B.Tech+Computer+Science+%26+Engineering;🏫+SSM+College+of+Engineering+%26+Technology;📜+Affiliated+to+University+of+Kashmir+·+2022–2026;⏳+Degree+conferral+pending" alt="Education" />
+  🎓 <b>B.Tech, Computer Science & Engineering</b><br/>
+  🏫 SSM College of Engineering & Technology · affiliated to University of Kashmir<br/>
+  📅 2022 – 2026 · <i>Degree conferral pending</i>
 </p>
 
 ---
