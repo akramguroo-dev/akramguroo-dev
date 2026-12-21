@@ -1,23 +1,20 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=220&section=header&text=Akram%20Guroo&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Akram Guroo banner" />
+</p>
 
-# Akram Guroo
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0A66C2&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%28Mobile+%26+Web%29;MERN+%7C+React+Native+%7C+Expo+%7C+Firebase;Building+OneBuddy+at+ANS+Oceanverse;Learning+System+Design+%26+Python" alt="Typing animation" />
+</p>
 
-### Full-Stack Developer (Mobile & Web)
+<p align="center">
+  <a href="https://www.linkedin.com/in/akram-guroo-b16014378"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://portfolio-puce-six-nm8nojm82f.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:akramguroo.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-![Mobile](https://img.shields.io/badge/Mobile-Development-0A66C2?style=for-the-badge)
-![Web](https://img.shields.io/badge/Web-Development-0A66C2?style=for-the-badge)
-![MERN](https://img.shields.io/badge/MERN-Stack-0A66C2?style=for-the-badge)
-![Open](https://img.shields.io/badge/Open_to-Opportunities-2EA44F?style=for-the-badge)
-
-I build web and mobile products end to end, from database schema and APIs to UI and deployment.
-
-📍 Jammu & Kashmir, India (remote) · 📫 akramguroo.dev@gmail.com
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akram-guroo-b16014378)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-puce-six-nm8nojm82f.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akramguroo.dev@gmail.com)
-
-</div>
+<p align="center">
+  📍 Jammu & Kashmir, India (remote) &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=akramguroo-dev&style=flat-square&color=0A66C2&label=Profile+Views" alt="profile views" />
+</p>
 
 ---
 
@@ -27,6 +24,18 @@ I build web and mobile products end to end, from database schema and APIs to UI 
 |---|---|---|
 | **Full-Stack Developer Intern (Mobile)** | ANS Oceanverse Technologies Private Limited | Building **OneBuddy**, a multi-service platform for food, grocery, rides, healthcare, home services, and delivery partners. React Native · Expo Router · TypeScript · Firebase |
 | **Full-Stack Developer Intern** *(previous)* | Saiteja Infotech Private Limited | Rebuilt the company website from WordPress into a React/Vite app with a Spring Boot and MySQL backend. The repo was handed over, and the company's DevOps team deployed it |
+
+---
+
+## 📊 GitHub at a Glance
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=akramguroo-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akramguroo-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=akramguroo-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
@@ -45,11 +54,7 @@ A production MERN job portal. I led a 3-person team as full-stack lead, architec
 - ⚡ Real-time messaging with Socket.io (typing indicators, read receipts)
 - 🛡️ Rate limiting, Helmet, input validation, cron-based auto-closing
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,socketio&perline=5" alt="HirePath stack" />
 
 🔗 [**Live App**](https://hirepath-eight.vercel.app) · 💻 [**GitHub**](https://github.com/akramguroo-dev/hirepath)
 
@@ -61,10 +66,7 @@ A production MERN job portal. I led a 3-person team as full-stack lead, architec
 
 Live broadcast across rooms, MongoDB-backed history, and online presence.
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,socketio&perline=4" alt="Chat stack" />
 
 🔗 [**Live App**](https://chat-app-seven-self-31.vercel.app) · 💻 [**GitHub**](https://github.com/akramguroo-dev/chat-app)
 
@@ -78,10 +80,7 @@ Live broadcast across rooms, MongoDB-backed history, and online presence.
 
 Task manager with full TypeScript typing, covered by a 25-test suite.
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,redux,ts,jest&perline=4" alt="Dashboard stack" />
 
 🔗 [**Live App**](https://dashboard-gold-theta-32.vercel.app) · 💻 [**GitHub**](https://github.com/akramguroo-dev/dashboard)
 
@@ -93,9 +92,7 @@ Task manager with full TypeScript typing, covered by a 25-test suite.
 
 Turns ingredients into recipes using Meta's Llama 3.3 via the Groq API.
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nodejs,express&perline=3" alt="Smart Chef stack" />
 
 🔗 [**Live App**](https://smart-chef-react-app.vercel.app/) · 💻 [**GitHub**](https://github.com/akramguroo-dev/smart-chef-react-app)
 
@@ -109,9 +106,7 @@ Turns ingredients into recipes using Meta's Llama 3.3 via the Groq API.
 ### Amazon Clone
 Multi-page e-commerce frontend with cart, checkout, and order tracking over a REST backend.
 
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="Amazon Clone stack" />
 
 🔗 [**Live Demo**](https://akramguroo-dev.github.io/amazon-clone-ecommerce-site/) · 💻 [**GitHub**](https://github.com/akramguroo-dev/amazon-clone-ecommerce-site)
 
@@ -121,45 +116,13 @@ Multi-page e-commerce frontend with cart, checkout, and order tracking over a RE
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,spring,firebase,mongodb,mysql,postgres,docker,git,github,python,java,cpp,c,postman,jest,vercel&perline=8" alt="Tech stack" />
+</p>
 
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Database & Cloud**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Languages & Tools**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-
-</div>
+<p align="center">
+  <b>React Native · Expo · Socket.io · Swagger · Thunder Client · Cloudinary · Render</b>
+</p>
 
 ---
 
@@ -182,11 +145,6 @@ Multi-page e-commerce frontend with cart, checkout, and order tracking over a RE
 
 ---
 
-<div align="center">
-
-*Learning by building, one feature at a time.* ✨
-
-[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-0A66C2?style=for-the-badge)](https://portfolio-puce-six-nm8nojm82f.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akram-guroo-b16014378)
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Learning+by+building%2C+one+feature+at+a+time.+%E2%9C%A8" alt="Closing line" />
+</p>
