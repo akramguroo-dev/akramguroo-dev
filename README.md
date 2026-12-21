@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=220&section=header&text=Akram%20Guroo&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Akram Guroo banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=240&section=header&text=Akram%20Guroo&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%28Mobile%20%26%20Web%29&descAlignY=58&descSize=20" alt="Akram Guroo" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0A66C2&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%28Mobile+%26+Web%29;MERN+%7C+React+Native+%7C+Expo+%7C+Firebase;Building+OneBuddy+at+ANS+Oceanverse;Learning+System+Design+%26+Python" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=0A66C2&center=true&vCenter=true&width=760&lines=MERN+%7C+React+Native+%7C+Expo+%7C+Firebase;Building+OneBuddy+at+ANS+Oceanverse;Learning+System+Design+%26+Python;Led+a+3-person+team+to+ship+HirePath" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -18,28 +18,23 @@
 
 ---
 
-## 💼 Currently
-
-| Role | Company | Focus |
-|---|---|---|
-| **Full-Stack Developer Intern (Mobile)** | ANS Oceanverse Technologies Private Limited | Building **OneBuddy**, a multi-service platform for food, grocery, rides, healthcare, home services, and delivery partners. React Native · Expo Router · TypeScript · Firebase |
-| **Full-Stack Developer Intern** *(previous)* | Saiteja Infotech Private Limited | Rebuilt the company website from WordPress into a React/Vite app with a Spring Boot and MySQL backend. The repo was handed over, and the company's DevOps team deployed it |
-
----
-
-## 📊 GitHub at a Glance
-
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=akramguroo-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akramguroo-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=💼%20Currently&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Currently" />
 </p>
+
 <p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=akramguroo-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=2EA44F&center=true&vCenter=true&width=800&lines=🟢+ANS+Oceanverse+Technologies+Pvt+Ltd+·+OneBuddy+(Mobile);🟢+6+service+categories:+food,+grocery,+rides,+healthcare,+home+services,+delivery;🟢+Stack:+React+Native+·+Expo+Router+·+TypeScript+·+Firebase" alt="Currently typing" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=6B7280&center=true&vCenter=true&width=800&lines=Previously:+Saiteja+Infotech+Pvt+Ltd+·+rebuilt+company+website+(React/Vite+%2B+Spring+Boot)" alt="Previously" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=🚀%20Featured%20Projects&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Featured Projects" />
+</p>
 
 <table>
 <tr>
@@ -48,15 +43,15 @@
 ### 🏗️ HirePath
 **Full-Stack Job & Internship Portal**
 
-A production MERN job portal. I led a 3-person team as full-stack lead, architecting and building approximately 95% of the system. Teammates built the frontend UI pages.
+Led a 3-person team as full-stack lead, architecting and building about 95% of the system.
 
-- 🔐 JWT auth, role-based access control, Cloudinary uploads
-- ⚡ Real-time messaging with Socket.io (typing indicators, read receipts)
-- 🛡️ Rate limiting, Helmet, input validation, cron-based auto-closing
+- 🔐 JWT auth, role-based access, Cloudinary uploads
+- ⚡ Real-time messaging with Socket.io
+- 🛡️ Rate limiting, Helmet, validation, cron-based auto-closing
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,socketio&perline=5" alt="HirePath stack" />
 
-🔗 [**Live App**](https://hirepath-eight.vercel.app) · 💻 [**GitHub**](https://github.com/akramguroo-dev/hirepath)
+🔗 [**Live**](https://hirepath-eight.vercel.app) · 💻 [**Code**](https://github.com/akramguroo-dev/hirepath)
 
 </td>
 <td width="50%" valign="top">
@@ -68,7 +63,7 @@ Live broadcast across rooms, MongoDB-backed history, and online presence.
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,socketio&perline=4" alt="Chat stack" />
 
-🔗 [**Live App**](https://chat-app-seven-self-31.vercel.app) · 💻 [**GitHub**](https://github.com/akramguroo-dev/chat-app)
+🔗 [**Live**](https://chat-app-seven-self-31.vercel.app) · 💻 [**Code**](https://github.com/akramguroo-dev/chat-app)
 
 </td>
 </tr>
@@ -78,11 +73,11 @@ Live broadcast across rooms, MongoDB-backed history, and online presence.
 ### 📊 Task Dashboard
 **Redux Toolkit + TypeScript**
 
-Task manager with full TypeScript typing, covered by a 25-test suite.
+Task manager with full TypeScript typing and a 25-test suite.
 
 <img src="https://skillicons.dev/icons?i=react,redux,ts,jest&perline=4" alt="Dashboard stack" />
 
-🔗 [**Live App**](https://dashboard-gold-theta-32.vercel.app) · 💻 [**GitHub**](https://github.com/akramguroo-dev/dashboard)
+🔗 [**Live**](https://dashboard-gold-theta-32.vercel.app) · 💻 [**Code**](https://github.com/akramguroo-dev/dashboard)
 
 </td>
 <td width="50%" valign="top">
@@ -94,57 +89,57 @@ Turns ingredients into recipes using Meta's Llama 3.3 via the Groq API.
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express&perline=3" alt="Smart Chef stack" />
 
-🔗 [**Live App**](https://smart-chef-react-app.vercel.app/) · 💻 [**GitHub**](https://github.com/akramguroo-dev/smart-chef-react-app)
+🔗 [**Live**](https://smart-chef-react-app.vercel.app/) · 💻 [**Code**](https://github.com/akramguroo-dev/smart-chef-react-app)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>🛒 More Projects (click to expand)</b></summary>
+<summary><b>🛒 More projects (click to expand)</b></summary>
 
-### Amazon Clone
-Multi-page e-commerce frontend with cart, checkout, and order tracking over a REST backend.
-
+**Amazon Clone:** multi-page e-commerce frontend with cart, checkout, and order tracking.
 <img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="Amazon Clone stack" />
-
-🔗 [**Live Demo**](https://akramguroo-dev.github.io/amazon-clone-ecommerce-site/) · 💻 [**GitHub**](https://github.com/akramguroo-dev/amazon-clone-ecommerce-site)
+🔗 [**Live**](https://akramguroo-dev.github.io/amazon-clone-ecommerce-site/) · 💻 [**Code**](https://github.com/akramguroo-dev/amazon-clone-ecommerce-site)
 
 </details>
 
 ---
 
-## 🛠️ Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,spring,firebase,mongodb,mysql,postgres,docker,git,github,python,java,cpp,c,postman,jest,vercel&perline=8" alt="Tech stack" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=🛠️%20Tech%20Stack&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Tech Stack" />
 </p>
 
 <p align="center">
-  <b>React Native · Expo · Socket.io · Swagger · Thunder Client · Cloudinary · Render</b>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,spring,firebase,mongodb,mysql,postgres,docker,git,github,python,java,cpp,c,postman,jest,vercel&perline=8" alt="Tech stack icons" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=800&color=0A66C2&center=true&vCenter=true&width=800&lines=React+Native+·+Expo+·+Socket.io+·+Swagger+·+Thunder+Client+·+Cloudinary+·+Render" alt="More tools" />
 </p>
 
 ---
 
-## 📚 Learning Now
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=📚%20Learning%20Now&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Learning Now" />
+</p>
 
-```diff
-+ Mobile app architecture with React Native, Expo, and TypeScript
-+ System design, starting with high-level planning
-+ DSA fundamentals in JavaScript           (planned next)
-+ Python
-```
-
----
-
-## 🎓 Education
-
-> **B.Tech in Computer Science & Engineering**
-> SSM College of Engineering & Technology, affiliated to University of Kashmir · 2022–2026
-> *Degree conferral pending*
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=F59E0B&center=true&vCenter=true&width=800&lines=🔨+Mobile+app+architecture+(React+Native+·+Expo+·+TypeScript);🧠+System+design,+starting+with+high-level+planning;🧮+DSA+fundamentals+in+JavaScript+(planned+next);🐍+Python" alt="Learning now" />
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Learning+by+building%2C+one+feature+at+a+time.+%E2%9C%A8" alt="Closing line" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1F2937&height=54&section=header&text=🎓%20Education&fontSize=26&fontColor=ffffff&animation=fadeIn" alt="Education" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=800&lines=🎓+B.Tech+Computer+Science+%26+Engineering;🏫+SSM+College+of+Engineering+%26+Technology;📜+Affiliated+to+University+of+Kashmir+·+2022–2026;⏳+Degree+conferral+pending" alt="Education" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:0A66C2&height=140&section=footer&text=Learning%20by%20building.&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=45" alt="Footer" />
 </p>
